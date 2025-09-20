@@ -1,0 +1,20 @@
+[2025-09-08 17:19:47,791] numexpr.utils - INFO - Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+[2025-09-08 17:19:47,791] numexpr.utils - INFO - NumExpr defaulting to 8 threads.
+[2025-09-08 17:19:48,493] root - INFO - ====================Data Ingestion log started.==================== 
+[2025-09-08 17:19:48,493] root - INFO - Data Ingestion Config: DatasetConfig(dataset_download_url='https://github.com/Abhinav0722/data-sets/raw/refs/heads/main/books_data.zip', raw_data_dir='artifacts\\dataset\\raw_data', ingested_dir='artifacts\\dataset\\ingested_data')
+[2025-09-08 17:19:48,494] root - INFO - Data Validation Config: DataValidationConfig(clean_data_dir='artifacts\\dataset\\clean_data', books_csv_file='artifacts\\dataset\\ingested_data\\BX-Books.csv', ratings_csv_file='artifacts\\dataset\\ingested_data\\BX-Book-Ratings.csv', serialized_objects_dir='artifacts\\serialized_objects')
+[2025-09-08 17:19:48,495] root - INFO - Downloading data from https://github.com/Abhinav0722/data-sets/raw/refs/heads/main/books_data.zip into file artifacts\dataset\raw_data\books_data.zip
+[2025-09-08 17:19:57,087] root - INFO - Downloaded data from https://github.com/Abhinav0722/data-sets/raw/refs/heads/main/books_data.zip into file artifacts\dataset\raw_data\books_data.zip
+[2025-09-08 17:19:57,946] root - INFO - Extracting zip file: artifacts\dataset\raw_data\books_data.zip into dir: artifacts\dataset\ingested_data
+[2025-09-08 17:19:57,946] root - INFO - ====================Data Ingestion log completed.==================== 
+
+
+[2025-09-08 17:19:57,946] root - INFO - ====================Data Validation log started.==================== 
+[2025-09-08 17:20:01,187] root - INFO -  Shape of ratings data file: (1149780, 3)
+[2025-09-08 17:20:01,187] root - INFO -  Shape of books data file: (271360, 8)
+[2025-09-08 17:20:03,079] root - INFO -  Shape of the final clean dataset: (59850, 9)
+[2025-09-08 17:20:03,454] root - INFO - Saved cleaned data to artifacts\dataset\clean_data
+[2025-09-08 17:20:03,526] root - INFO - Saved final_rating serialization object to artifacts\serialized_objects
+[2025-09-08 17:20:03,638] root - INFO - ====================Data Validation log completed.==================== 
+
+

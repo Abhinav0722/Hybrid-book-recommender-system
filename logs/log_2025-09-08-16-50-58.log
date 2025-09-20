@@ -1,0 +1,8 @@
+[2025-09-08 16:50:58,206] root - INFO - ====================Data Ingestion log started.==================== 
+[2025-09-08 16:50:58,207] root - INFO - Data Ingestion Config: DatasetConfig(dataset_download_url='https://github.com/Abhinav0722/data-sets/raw/refs/heads/main/books_data.zip', raw_data_dir='artifacts\\dataset\\raw_data', ingested_dir='artifacts\\dataset\\ingested_data')
+[2025-09-08 16:50:58,210] root - INFO - Downloading data from https://github.com/Abhinav0722/data-sets/raw/refs/heads/main/books_data.zip into file artifacts\dataset\raw_data\books_data.zip
+[2025-09-08 16:51:08,237] root - INFO - Downloaded data from https://github.com/Abhinav0722/data-sets/raw/refs/heads/main/books_data.zip into file artifacts\dataset\raw_data\books_data.zip
+[2025-09-08 16:51:09,158] root - INFO - Extracting zip file: artifacts\dataset\raw_data\books_data.zip into dir: artifacts\dataset\ingested_data
+[2025-09-08 16:51:09,158] root - INFO - ====================Data Ingestion log completed.==================== 
+
+

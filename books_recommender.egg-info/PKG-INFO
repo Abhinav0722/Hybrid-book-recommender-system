@@ -1,0 +1,12 @@
+Metadata-Version: 2.1
+Name: books_recommender
+Version: 0.0.1
+Summary: A small local packages for ML based books recommendations
+Author: Abhinav Gadhamsetty
+Author-email: abhinavgadamsetty1289@gmail.com
+Requires-Python: >=3.7
+Description-Content-Type: text/markdown
+
+# Hybrid Book Recommender
+
+This is a project to build a hybrid book recommendation system using Python.
